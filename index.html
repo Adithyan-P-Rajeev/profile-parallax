@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A fan-made interactive profile concept inspired by the music and visual world of The Weeknd."
+    />
+    <title>After Dark — The Weeknd Fan Profile</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#aura" aria-label="After Dark home">AFTER DARK</a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#aura">Aura</a>
+        <a href="#record">Top record</a>
+        <a href="#contact">Create yours</a>
+      </nav>
+
+    </header>
+
+    <main>
+      <section class="hero-scene" id="aura">
+        <div class="hero-panel">
+          <div class="hero-rule rule-one"></div>
+          <div class="hero-rule rule-two"></div>
+          <p class="hero-kicker">Canadian artist · songwriter · performer</p>
+          <h1 aria-label="The Weeknd">THE<br />WEEKND</h1>
+
+          <figure class="hero-portrait" id="heroPortrait">
+            <img
+              src="assets/weeknd-portrait.jpg"
+              alt="Portrait of The Weeknd wearing dark glasses"
+            />
+            <figcaption>
+              <span>Abel Tesfaye</span>
+              <span>Toronto / Worldwide</span>
+            </figcaption>
+          </figure>
+
+          <a
+            class="song-card card-one"
+            data-song-card
+            data-depth="1.1"
+            data-direction="-1"
+            href="https://open.spotify.com/search/The%20Weeknd%20Privilege"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/privilege.jpeg"
+              alt="Music player card for Privilege by The Weeknd"
+            />
+          </a>
+
+          <a
+            class="song-card card-two"
+            data-song-card
+            data-depth="0.72"
+            data-direction="1"
+            href="https://open.spotify.com/search/The%20Weeknd%20The%20Hills"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/the-hills.jpeg"
+              alt="Music card for The Hills by The Weeknd"
+            />
+          </a>
+
+          <a
+            class="song-card card-three"
+            data-song-card
+            data-depth="0.9"
+            data-direction="1"
+            href="https://open.spotify.com/search/The%20Weeknd%20Nothing%20Without%20You"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/nothing-without-you.webp"
+              alt="Music player card for Nothing Without You by The Weeknd"
+            />
+          </a>
+
+          <a
+            class="song-card card-four"
+            data-song-card
+            data-depth="1.24"
+            data-direction="1"
+            href="https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/spotify-waveform.webp"
+              alt="Green Spotify logo and sound waveform pattern"
+            />
+          </a>
+
+          <a
+            class="song-card card-five"
+            data-song-card
+            data-depth="0.84"
+            data-direction="1"
+            href="https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/week-collage.webp"
+              alt="The Weeknd album artwork collage spelling WEEK"
+            />
+          </a>
+
+          <a
+            class="song-card card-six"
+            data-song-card
+            data-depth="1.18"
+            data-direction="-1"
+            href="https://open.spotify.com/search/The%20Weeknd%20Reminder"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/reminder.webp"
+              alt="Music player card for Reminder by The Weeknd"
+            />
+          </a>
+
+          <a
+            class="song-card card-seven"
+            data-song-card
+            data-depth="0.65"
+            data-direction="-1"
+            href="https://open.spotify.com/search/The%20Weeknd%20Alone%20Again"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/alone-again.jpeg"
+              alt="Music player card for Alone Again by The Weeknd"
+            />
+          </a>
+
+          <a
+            class="song-card card-eight"
+            data-song-card
+            data-depth="0.98"
+            data-direction="-1"
+            href="https://open.spotify.com/search/The%20Weeknd%20After%20Hours"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/song-cards/after-hours.webp"
+              alt="Music player card for After Hours by The Weeknd"
+            />
+          </a>
+
+          <a class="scroll-note" href="#record">
+            <span></span>
+            Scroll into the sound
+          </a>
+        </div>
+      </section>
+
+      <section class="performance" id="record">
+        <div class="performance-heading">
+          <p>02 / The record</p>
+          <h2>One voice.<br />Five billion plays.</h2>
+        </div>
+
+        <div class="performance-grid">
+          <div class="sound-column">
+            <div class="microphone" data-float="0.08" aria-hidden="true">
+              <div class="mic-capsule">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="mic-joint"></div>
+              <div class="mic-handle"></div>
+              <div class="mic-cable"></div>
+            </div>
+
+            <a
+              class="top-track"
+              href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b"
+              target="_blank"
+              rel="noreferrer"
+              data-float="0.035"
+            >
+              <div class="track-number">01</div>
+              <div>
+                <p>Most-streamed track on Spotify</p>
+                <h3>Blinding Lights</h3>
+                <span>The Weeknd · After Hours</span>
+              </div>
+              <div class="track-play">▶</div>
+            </a>
+          </div>
+
+          <figure class="live-card" data-float="-0.045">
+            <img
+              src="assets/weeknd-live.jpg"
+              alt="The Weeknd performing on a blue-lit stadium stage"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>After Hours Til Dawn</span>
+              <span>Paris / 2023</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-overlay"></div>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p>03 / Create yours</p>
+            <h2>Your story deserves its own atmosphere.</h2>
+            <span>
+              Artist profiles, personal portfolios, and visual experiences built
+              around your voice.
+            </span>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="project">Tell me about the profile</label>
+              <textarea
+                id="project"
+                name="project"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-bottom">
+              <p id="formMessage" aria-live="polite">
+                This demo form keeps everything on this page.
+              </p>
+              <button type="submit">Start a profile ↗</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#aura">AFTER DARK</a>
+        <nav aria-label="Footer navigation">
+          <a href="#aura">Aura</a>
+          <a href="#record">Record</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#aura">Back to top ↑</a>
+      </div>
+
+    </footer>
+  </body>
+</html>
